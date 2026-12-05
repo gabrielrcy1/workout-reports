@@ -1,0 +1,64 @@
+{
+  "title": "Upper Body A",
+  "routine": "Workout 3",
+  "dateLabel": "Fri, Dec 4",
+  "startedAt": "2026-12-04T21:23:50Z",
+  "durationMin": 92,
+  "volumeLb": 5162,
+  "volumeKg": 2342,
+  "sets": 15,
+  "sleep": {
+    "ok": true,
+    "text": "7 hour sleep ✅"
+  },
+  "cardio": [
+    {
+      "name": "Stretching",
+      "minutes": 11
+    },
+    {
+      "name": "Cycling",
+      "minutes": 25
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Shoulder Press (Dumbbell)",
+      "sets": 3,
+      "top": "55 lb × 10",
+      "detail": "50×10, 50×10, 55×10",
+      "note": "Need to arch back a bit, bench not completely straight"
+    },
+    {
+      "name": "Lateral Raise On Incline Bench",
+      "sets": 3,
+      "top": "12.5 lb × 12",
+      "detail": "12.5×8, 12.5×10, 12.5×12",
+      "note": "Slow movement"
+    },
+    {
+      "name": "Rear Delt Reverse Fly (Cable)",
+      "sets": 3,
+      "top": "14 lb × 15",
+      "detail": "12.5×15, 14×15, 14×15"
+    },
+    {
+      "name": "Lateral Raise (Cable)",
+      "sets": 3,
+      "top": "14 lb × 12",
+      "detail": "12.5×12, 14×12, 14×8"
+    },
+    {
+      "name": "Shrug (Dumbbell)",
+      "sets": 3,
+      "top": "50 lb × 20",
+      "detail": "50×20, 50×12, 50×12"
+    }
+  ],
+  "next": [
+    "Shoulder press: 55 lb on all 3 sets (you hit 55 × 10 on the last one)",
+    "Incline lateral raise: 12.5 lb × 12 on every set before going heavier",
+    "Keep the slow tempo and the bench angle fix"
+  ],
+  "updatedAt": "2026-12-05T20:00:00Z"
+}
