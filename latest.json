@@ -12,6 +12,7 @@
     "ok": false,
     "text": "7 hour sleep ❌"
   },
+  "avgHeartRate": 132,
   "cardio": [
     {
       "name": "Stretching",
@@ -69,5 +70,5 @@
     "Next Pull: deadlift 130 × 6 on all 3 sets with a clean lockout",
     "Lat pulldown 130 × 8 × 3 before going back to 135"
   ],
-  "updatedAt": "2026-12-08T03:47:50Z"
+  "updatedAt": "2026-12-08T04:33:24Z"
 }
