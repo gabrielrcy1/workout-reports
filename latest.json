@@ -1,76 +1,56 @@
 {
-  "title": "Push",
-  "routine": "Work Out 1",
-  "dateLabel": "Wed, Dec 9",
-  "reportUrl": "https://claude.ai/artifact/GaQ5832rm6p7CRgGqw4zR9",
-  "startedAt": "2026-12-10T04:59:31Z",
-  "durationMin": 90,
-  "volumeLb": 9038,
-  "volumeKg": 4100,
-  "sets": 21,
+  "title": "Upper A",
+  "routine": "Workout 3",
+  "dateLabel": "Sat, Dec 12",
+  "reportUrl": "https://claude.ai/artifact/47P8dTe2BrMfxHj4Zcvd6j",
+  "startedAt": "2026-12-12T23:36:48Z",
+  "durationMin": 48,
+  "volumeLb": 4778,
+  "volumeKg": 2167,
+  "sets": 11,
   "sleep": {
     "ok": false,
-    "text": "7 hour sleep ❌"
+    "text": "5.9 h sleep (watch) ❌"
   },
   "sleepStatus": "red",
   "cardio": [
     {
       "name": "Stretching",
-      "minutes": 5
+      "minutes": 10
     }
   ],
   "lifts": [
     {
-      "name": "Bench Press (Barbell)",
+      "name": "Shoulder Press (Dumbbell)",
       "sets": 3,
-      "top": "100 lb × 4",
-      "detail": "70×6, 90×6, 100×4",
-      "note": "100 lb heavy, last rep not as clean"
+      "top": "50 lb × 12",
+      "detail": "50×12, 50×12, 50×12",
+      "note": "Failed at 55; needs more rest and sleep"
     },
     {
-      "name": "Incline Bench Press (Dumbbell)",
+      "name": "Lateral Raise On Incline Bench",
       "sets": 3,
-      "top": "55 lb × 10",
-      "detail": "50×10, 55×10, 55×10",
-      "note": "55 lb, perfect reps"
+      "top": "12.5 lb × 12",
+      "detail": "12.5×12, 12.5×12, 12.5×12"
     },
     {
-      "name": "Cable Fly Crossovers",
-      "sets": 3,
-      "top": "23 lb × 12",
-      "detail": "23×12, 23×12, 23×12",
-      "note": "Earlier weights may be logged in kg; fix old entries"
+      "name": "Rear Delt Reverse Fly (Cable)",
+      "sets": 2,
+      "top": "12.5 lb × 15",
+      "detail": "14×10, 12.5×15",
+      "note": "Body needs rest"
     },
     {
-      "name": "Triceps Rope Pushdown",
+      "name": "Shrug (Dumbbell)",
       "sets": 3,
-      "top": "59 lb × 12",
-      "detail": "54.5×12, 59×12, 59×12"
-    },
-    {
-      "name": "Overhead Triceps Extension (Cable)",
-      "sets": 3,
-      "top": "36 lb × 12",
-      "detail": "36×12, 36×10, 36×8",
-      "note": "Step further out, rope close to the head"
-    },
-    {
-      "name": "Lateral Raise (Dumbbell)",
-      "sets": 3,
-      "top": "20 lb × 15",
-      "detail": "15×15, 20×15, 20×10"
-    },
-    {
-      "name": "Lying Neck Curls (Weighted)",
-      "sets": 3,
-      "top": "25 lb × 20",
-      "detail": "25×15, 25×20, 25×20"
+      "top": "50 lb × 20",
+      "detail": "50×20, 50×12, 50×12"
     }
   ],
   "next": [
-    "Legs next (18 days since the last): squat 120 lb × 6 × 3, try 130",
-    "Next Push: bench 100 × 5 with every rep clean",
-    "Incline DB 55 × 12 on all 3 sets before trying 60"
+    "Rest Sunday, then Legs Monday: squat 120 lb × 6 × 3",
+    "Week 6: a rest day between lifting days unless you slept 7 h",
+    "Next Upper A: shoulder press 50 × 12 × 3, then 55 × 8 after 7 h sleep"
   ],
-  "updatedAt": "2026-12-10T07:26:34Z"
+  "updatedAt": "2026-12-13T17:05:21Z"
 }
