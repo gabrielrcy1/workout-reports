@@ -1,16 +1,16 @@
 {
-  "title": "Upper A",
-  "routine": "Workout 3",
-  "dateLabel": "Sat, Dec 12",
-  "reportUrl": "https://claude.ai/artifact/47P8dTe2BrMfxHj4Zcvd6j",
-  "startedAt": "2026-12-12T23:36:48Z",
-  "durationMin": 48,
-  "volumeLb": 4778,
-  "volumeKg": 2167,
-  "sets": 11,
+  "title": "Push",
+  "routine": "Work Out 1",
+  "dateLabel": "Tue, Dec 15",
+  "reportUrl": "https://claude.ai/artifact/29mGqGAiL96Z7g5dvGM7Nw",
+  "startedAt": "2026-12-16T02:27:42Z",
+  "durationMin": 68,
+  "volumeLb": 8446,
+  "volumeKg": 3831,
+  "sets": 21,
   "sleep": {
     "ok": false,
-    "text": "5.9 h sleep (watch) ❌"
+    "text": "7h sleep ❌"
   },
   "sleepStatus": "red",
   "cardio": [
@@ -21,36 +21,49 @@
   ],
   "lifts": [
     {
-      "name": "Shoulder Press (Dumbbell)",
+      "name": "Bench Press (Barbell)",
       "sets": 3,
-      "top": "50 lb × 12",
-      "detail": "50×12, 50×12, 50×12",
-      "note": "Failed at 55; needs more rest and sleep"
+      "top": "100 lb × 5",
+      "detail": "80×6, 100×5, 100×3",
+      "note": "Better movement; last set hard, wrist weak"
     },
     {
-      "name": "Lateral Raise On Incline Bench",
+      "name": "Incline Bench Press (Dumbbell)",
       "sets": 3,
-      "top": "12.5 lb × 12",
-      "detail": "12.5×12, 12.5×12, 12.5×12"
+      "top": "55 lb × 12",
+      "detail": "55×12, 55×12, 55×12",
+      "note": "Ties best; try 60 lb next"
     },
     {
-      "name": "Rear Delt Reverse Fly (Cable)",
-      "sets": 2,
-      "top": "12.5 lb × 15",
-      "detail": "14×10, 12.5×15",
-      "note": "Body needs rest"
+      "name": "Cable Fly Crossovers",
+      "sets": 3,
+      "top": "27.5 lb × 12",
+      "detail": "24×12, 25.5×12, 27.5×12",
+      "note": "Very tired after the incline"
     },
     {
-      "name": "Shrug (Dumbbell)",
+      "name": "Triceps Rope Pushdown",
       "sets": 3,
-      "top": "50 lb × 20",
-      "detail": "50×20, 50×12, 50×12"
+      "top": "59 lb × 15",
+      "detail": "59×15, 64×10, 64×11"
+    },
+    {
+      "name": "Overhead Triceps Extension (Cable)",
+      "sets": 3,
+      "top": "42.5 lb × 9",
+      "detail": "39×12, 42.5×9, 42.5×9"
+    },
+    {
+      "name": "Lateral Raise (Dumbbell)",
+      "sets": 3,
+      "top": "20 lb × 15",
+      "detail": "20×15, 20×15, 20×10"
     }
   ],
   "next": [
-    "Rest Sunday, then Legs Monday: squat 120 lb × 6 × 3",
-    "Week 6: a rest day between lifting days unless you slept 7 h",
-    "Next Upper A: shoulder press 50 × 12 × 3, then 55 × 8 after 7 h sleep"
+    "Legs next (24 days since the last): squat 120 lb × 6 × 3",
+    "Next Push: bench 100 × 5 × 2 with a straight wrist",
+    "Incline: try 60 lb × 8, then 55 × 12"
   ],
-  "updatedAt": "2026-12-13T17:05:21Z"
+  "updatedAt": "2026-12-16T05:03:42Z"
 }
