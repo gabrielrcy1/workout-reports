@@ -1,69 +1,63 @@
 {
-  "title": "Push",
-  "routine": "Work Out 1",
-  "dateLabel": "Tue, Dec 15",
-  "reportUrl": "https://claude.ai/artifact/29mGqGAiL96Z7g5dvGM7Nw",
-  "startedAt": "2026-12-16T02:27:42Z",
-  "durationMin": 68,
-  "volumeLb": 8446,
-  "volumeKg": 3831,
-  "sets": 21,
+  "title": "Pull",
+  "routine": "Workout 2",
+  "dateLabel": "Wed, Dec 16",
+  "reportUrl": "https://claude.ai/artifact/6wv7BVj7HCJP8jWo86eS3Y",
+  "startedAt": "2026-12-17T01:49:05Z",
+  "durationMin": 56,
+  "volumeLb": 5490,
+  "volumeKg": 2490,
+  "sets": 12,
   "sleep": {
     "ok": false,
-    "text": "7h sleep ❌"
+    "text": "5.7 h sleep (watch) ❌"
   },
   "sleepStatus": "red",
   "cardio": [
     {
       "name": "Stretching",
-      "minutes": 10
+      "minutes": 4
     }
   ],
   "lifts": [
     {
-      "name": "Bench Press (Barbell)",
-      "sets": 3,
-      "top": "100 lb × 5",
-      "detail": "80×6, 100×5, 100×3",
-      "note": "Better movement; last set hard, wrist weak"
+      "name": "Deadlift (Barbell)",
+      "sets": 2,
+      "top": "130 lb × 6",
+      "detail": "130×4, 130×6"
     },
     {
-      "name": "Incline Bench Press (Dumbbell)",
-      "sets": 3,
-      "top": "55 lb × 12",
-      "detail": "55×12, 55×12, 55×12",
-      "note": "Ties best; try 60 lb next"
+      "name": "Dumbbell Row",
+      "sets": 2,
+      "top": "65 lb × 6",
+      "detail": "65×6, 65×6",
+      "note": "Right arm is weak"
     },
     {
-      "name": "Cable Fly Crossovers",
-      "sets": 3,
-      "top": "27.5 lb × 12",
-      "detail": "24×12, 25.5×12, 27.5×12",
-      "note": "Very tired after the incline"
+      "name": "Lat Pulldown (Cable)",
+      "sets": 2,
+      "top": "130 lb × 8",
+      "detail": "130×8, 130×8",
+      "note": "Light metal bar, great movement"
     },
     {
-      "name": "Triceps Rope Pushdown",
+      "name": "Hammer Curl (Dumbbell)",
       "sets": 3,
-      "top": "59 lb × 15",
-      "detail": "59×15, 64×10, 64×11"
+      "top": "30 lb × 8",
+      "detail": "27.5×8, 30×8, 30×8",
+      "note": "New best"
     },
     {
-      "name": "Overhead Triceps Extension (Cable)",
+      "name": "Behind the Back Curl (Cable)",
       "sets": 3,
-      "top": "42.5 lb × 9",
-      "detail": "39×12, 42.5×9, 42.5×9"
-    },
-    {
-      "name": "Lateral Raise (Dumbbell)",
-      "sets": 3,
-      "top": "20 lb × 15",
-      "detail": "20×15, 20×15, 20×10"
+      "top": "17.5 lb × 12",
+      "detail": "17.5×12, 17.5×12, 17.5×12"
     }
   ],
   "next": [
-    "Legs next (24 days since the last): squat 120 lb × 6 × 3",
-    "Next Push: bench 100 × 5 × 2 with a straight wrist",
-    "Incline: try 60 lb × 8, then 55 × 12"
+    "Rest tomorrow, then Legs: squat 120 lb × 6 × 3",
+    "Next Pull: deadlift 130 × 6 × 3 after warm-ups",
+    "Rows: start with the right arm, 65 × 6 × 3"
   ],
-  "updatedAt": "2026-12-16T05:03:42Z"
+  "updatedAt": "2026-12-17T03:03:29Z"
 }
