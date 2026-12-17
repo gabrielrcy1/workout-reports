@@ -10,9 +10,9 @@
   "sets": 12,
   "sleep": {
     "ok": false,
-    "text": "5.7 h sleep (watch) ❌"
+    "text": "Sleep not tracked (no watch)"
   },
-  "sleepStatus": "red",
+  "sleepStatus": "unknown",
   "cardio": [
     {
       "name": "Stretching",
@@ -23,41 +23,41 @@
     {
       "name": "Deadlift (Barbell)",
       "sets": 2,
-      "top": "130 lb × 6",
-      "detail": "130×4, 130×6"
+      "top": "130 lb \u00d7 6",
+      "detail": "130\u00d74, 130\u00d76"
     },
     {
       "name": "Dumbbell Row",
       "sets": 2,
-      "top": "65 lb × 6",
-      "detail": "65×6, 65×6",
+      "top": "65 lb \u00d7 6",
+      "detail": "65\u00d76, 65\u00d76",
       "note": "Right arm is weak"
     },
     {
       "name": "Lat Pulldown (Cable)",
       "sets": 2,
-      "top": "130 lb × 8",
-      "detail": "130×8, 130×8",
+      "top": "130 lb \u00d7 8",
+      "detail": "130\u00d78, 130\u00d78",
       "note": "Light metal bar, great movement"
     },
     {
       "name": "Hammer Curl (Dumbbell)",
       "sets": 3,
-      "top": "30 lb × 8",
-      "detail": "27.5×8, 30×8, 30×8",
+      "top": "30 lb \u00d7 8",
+      "detail": "27.5\u00d78, 30\u00d78, 30\u00d78",
       "note": "New best"
     },
     {
       "name": "Behind the Back Curl (Cable)",
       "sets": 3,
-      "top": "17.5 lb × 12",
-      "detail": "17.5×12, 17.5×12, 17.5×12"
+      "top": "17.5 lb \u00d7 12",
+      "detail": "17.5\u00d712, 17.5\u00d712, 17.5\u00d712"
     }
   ],
   "next": [
-    "Rest tomorrow, then Legs: squat 120 lb × 6 × 3",
-    "Next Pull: deadlift 130 × 6 × 3 after warm-ups",
-    "Rows: start with the right arm, 65 × 6 × 3"
+    "Rest tomorrow, then Legs: squat 120 lb \u00d7 6 \u00d7 3",
+    "Next Pull: deadlift 130 \u00d7 6 \u00d7 3 after warm-ups",
+    "Rows: start with the right arm, 65 \u00d7 6 \u00d7 3"
   ],
-  "updatedAt": "2026-12-17T03:03:29Z"
+  "updatedAt": "2026-12-17T06:42:49Z"
 }
